@@ -1,0 +1,11 @@
+h1:hover{
+    background-color: rgb(233, 142, 245);
+}
+h1::first-letter {
+    font-size: 50px;
+    color: rgb(224, 164, 137);
+}
+#myvideo{
+    width: 100vw;
+    height: 100vh;
+}
